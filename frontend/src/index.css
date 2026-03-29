@@ -1,0 +1,35 @@
+:root {
+  --font-heading: 'Rockwell', 'Cambria', 'Bookman Old Style', serif;
+  --font-body: 'Candara', 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #1f2937;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(251, 146, 60, 0.28), transparent 35%),
+    radial-gradient(circle at 88% 90%, rgba(20, 184, 166, 0.24), transparent 38%),
+    linear-gradient(150deg, #fef3c7 0%, #ffffff 40%, #ccfbf1 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+p {
+  margin: 0;
+}
